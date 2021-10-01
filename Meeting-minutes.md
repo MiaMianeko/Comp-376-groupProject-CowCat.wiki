@@ -39,3 +39,22 @@ To discuss next meeting:
 - Task division
 - Supported software
 
+-------------------------------------------------
+**Meeting 2 - Sep 30th
+8:20 to 8:50**
+
+Discussed Topics:
+- Choose the topic
+- Mechanics we could use
+- Procedure of our project
+
+
+To be done for next meeting:
+- game proposal
+- story base
+
+To discuss next meeting:
+- game proposal
+- game mechanic
+- game theme and concept
+

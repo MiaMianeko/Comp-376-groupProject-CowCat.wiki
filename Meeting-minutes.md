@@ -58,3 +58,21 @@ To discuss next meeting:
 - game mechanic
 - game theme and concept
 
+-------------------------------------------------
+**Meeting 3 - Our 5th
+4:30 to 5:30**
+
+Discussed Topics:
+- Gaming proposal completion
+- Gaming presentation completion
+- Next Milestone tasks
+- Date for next meeting
+
+
+To be done for next meeting:
+- Develop more details in story
+- Develop more scenes and characters
+
+To discuss next meeting:
+- Story
+- Task division

@@ -66,6 +66,9 @@ Discussed Topics:
 - Gaming proposal completion
 - Gaming presentation completion
 - Next Milestone tasks
+- Possible Endings for our game:fake happy ending, true sad endings;The main character gonna choose between stay with friend in a forever dream or leave the friend and go back to cruel reality.
+- Possible puzzles, such as box pushing, key finding.
+- The possibility of gender choice.
 - Date for next meeting
 
 
@@ -74,5 +77,5 @@ To be done for next meeting:
 - Develop more scenes and characters
 
 To discuss next meeting:
-- Story
+- Story seperation
 - Task division

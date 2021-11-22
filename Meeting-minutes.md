@@ -59,23 +59,67 @@ To discuss next meeting:
 - game theme and concept
 
 -------------------------------------------------
-**Meeting 3 - Our 5th
+**Meeting 4 - Oct 5th
 4:30 to 5:30**
 
 Discussed Topics:
 - Gaming proposal completion
 - Gaming presentation completion
 - Next Milestone tasks
-- Possible Endings for our game:fake happy ending, true sad endings;The main character gonna choose between stay with friend in a forever dream or leave the friend and go back to cruel reality.
+- Possible Endings for our game: fake happy endings, true sad endings; The main character gonna choose between staying with a friend in a forever dream or leaving the friend and going back to cruel reality.
 - Possible puzzles, such as box pushing, key finding.
 - The possibility of gender choice.
-- Date for next meeting
+- Date for the next meeting
 
 
 To be done for next meeting:
-- Develop more details in story
+- Develop more details in the story
 - Develop more scenes and characters
 
 To discuss next meeting:
-- Story seperation
+- Story separation
 - Task division
+
+-------------------------------------------------
+**Meeting 5 - Nov 3rd
+3:00 to 11:30**
+
+Discussed Topics:
+- GGD completion
+- add chapter 1 to the game 
+- Puzzle designing
+- Plot updated
+- Date for the next meeting
+
+
+To be done for next meeting:
+- Next puzzles design
+- Next plot design
+
+
+To discuss next meeting:
+- Next puzzle
+- Next plot
+
+------------------------------------------------------------------
+
+**Meeting 6 - Nov 19th
+3:00 to 9:30**
+
+Discussed Topics:
+- Finish up the toy room scene.
+- Finish up the hall puzzle scene.
+- Wrap up the Main UI feature
+- Design hospital puzzles.
+- Date for the next meeting
+
+
+To be done for next meeting:
+- Hospital hall scene assets complete.
+- Hospital maternity room assets complete.
+
+
+
+To discuss next meeting:
+- Updated hall content
+- Code progression

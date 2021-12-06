@@ -123,3 +123,120 @@ To be done for next meeting:
 To discuss next meeting:
 - Updated hall content
 - Code progression
+
+------------------------------------------------------------------
+
+**Meeting 7 - Nov 24th
+3:00 to 9:30**
+
+Discussed Topics:
+- Clean up the code toy room scene.
+- Clean up the hall puzzle scene.
+- Hospital scene plot.
+- bugs
+- Date for the next meeting
+
+
+To be done for next meeting:
+- hall loop completed
+- Hospital assets totally complete and puzzle design.
+
+
+
+To discuss next meeting:
+- hospital puzzle content
+- Code progression
+
+------------------------------------------------------------------
+
+**Meeting 8 - Nov 30th
+3:00 to 9:30**
+
+Discussed Topics:
+- Finish up the lab scene.
+- Finish up the maternity scene.
+- Finish up the morgue scene.
+- Plot after solved hospital puzzle.
+- Date for the next meeting
+
+
+To be done for next meeting:
+- Hospital puzzle complete.
+- Chasing scene is complete or mostly done.
+
+
+
+To discuss next meeting:
+- Endings
+- Code progression
+------------------------------------------------------------------
+
+**Meeting 9 - Dec 1st
+3:00 to 11:30**
+
+Discussed Topics:
+- Chasing scene progress.
+- Bugs in the previous scene.
+- Dialogue.
+- Different endings.
+- Date for the next meeting
+
+
+To be done for next meeting:
+- Chasing scene is complete.
+- Character photo added.
+- Ending picture added.
+- Fix existing bugs.
+
+
+
+To discuss next meeting:
+- Endings
+- How to place hint items
+- presentation preparation
+- Code progression
+------------------------------------------------------------------
+
+**Meeting 10 - Dec 2nd
+3:00 to 11:30**
+
+Discussed Topics:
+- Finish up the bad ending scene.
+- Improve dialogue.
+- Fix more bugs
+- Try update on WebGL
+- Presentation preparation
+- Date for the next meeting
+
+
+To be done for next meeting:
+- Fix more bugs
+- Bad ending complete
+- All bgm and sound effect added
+
+
+
+To discuss next meeting:
+- Fix more bugs
+- Presentation preparation
+------------------------------------------------------------------
+
+**Meeting 11 - Dec 3rd
+3:00 to 9:30**
+
+Discussed Topics:
+- Fix more bugs
+- Presentation!
+- Watch presentation
+
+
+To be done for next meeting:
+- GDD to be done
+- Video to be done
+- Fix more bugs
+- Try fix bugs on webGL
+
+
+
+To discuss next meeting:
+- Final deploy
